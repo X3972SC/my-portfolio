@@ -1,0 +1,985 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="沐沐商城精選時尚實用側背包，優惠價199元，隨心搭配日常，展現獨特品味。">
+    <title>沐沐商城｜日常質感側背包</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700;800&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        :root {
+            --peach: #fcb69f;
+            --cream: #ffecd2;
+            --bg: #fffaf5;
+            --brown: #5d4e4e;
+            --text: #7a6a6a;
+            --white: #ffffff;
+            --border: #f5e4d9;
+            --gradient: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            --shadow: 0 8px 25px rgba(174, 123, 100, 0.10);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1160px;
+            margin: auto;
+        }
+
+        .section {
+            padding: 90px 0;
+        }
+
+        .section-title {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            color: var(--brown);
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 12px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text);
+            margin-bottom: 48px;
+            font-size: 0.95rem;
+        }
+
+        .highlight {
+            color: #df927d;
+        }
+
+        /* Header */
+        header {
+            background: rgba(255, 250, 245, 0.95);
+            padding: 16px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(12px);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            font-size: 1.65rem;
+            font-weight: 900;
+            color: var(--brown);
+        }
+
+        .logo i {
+            color: #e99c87;
+            margin-right: 6px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            font-size: 0.92rem;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: #df927d;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 13px 30px;
+            border-radius: 50px;
+            background: var(--gradient);
+            color: #654c45;
+            font-weight: 700;
+            box-shadow: 0 5px 15px rgba(232, 160, 133, 0.25);
+            transition: 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 9px 20px rgba(232, 160, 133, 0.35);
+        }
+
+        /* Hero */
+        .hero {
+            padding: 75px 0 85px;
+            background:
+                radial-gradient(circle at 10% 20%, #fff0e2 0, transparent 25%),
+                radial-gradient(circle at 90% 80%, #ffe6dc 0, transparent 28%),
+                var(--bg);
+            position: relative;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .hero-tag {
+            display: inline-block;
+            background: #fff0e5;
+            color: #d58e79;
+            padding: 7px 17px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            font-size: clamp(2.3rem, 5vw, 3.6rem);
+            color: var(--brown);
+            line-height: 1.45;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.05rem;
+            margin-bottom: 28px;
+            max-width: 490px;
+        }
+
+        .hero-features {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 28px;
+            font-size: 0.88rem;
+        }
+
+        .hero-features span i {
+            color: #e69e86;
+            margin-right: 5px;
+        }
+
+        .hero-image {
+            position: relative;
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 30px;
+            box-shadow: 0 15px 40px rgba(174, 123, 100, 0.15);
+            object-fit: cover;
+            aspect-ratio: 4 / 3;
+        }
+
+        .floating-note {
+            position: absolute;
+            bottom: -22px;
+            left: -25px;
+            background: white;
+            padding: 15px 22px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            color: var(--brown);
+            font-size: 0.9rem;
+        }
+
+        .floating-note i {
+            color: #e99c87;
+            margin-right: 7px;
+        }
+
+        .decoration {
+            position: absolute;
+            color: #e9ad98;
+            opacity: 0.6;
+            font-size: 2rem;
+        }
+
+        .decoration.one {
+            top: 45px;
+            right: 8%;
+        }
+
+        .decoration.two {
+            bottom: 55px;
+            left: 5%;
+        }
+
+        /* Pain Points */
+        .pain-section {
+            background: white;
+        }
+
+        .pain-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .pain-card {
+            padding: 32px 25px;
+            text-align: center;
+            background: #fffaf6;
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            transition: 0.3s;
+        }
+
+        .pain-card:hover {
+            transform: translateY(-7px);
+            box-shadow: var(--shadow);
+        }
+
+        .pain-icon {
+            width: 65px;
+            height: 65px;
+            background: var(--gradient);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 20px;
+            color: #76564c;
+            font-size: 1.5rem;
+        }
+
+        .pain-card h3 {
+            color: var(--brown);
+            margin-bottom: 10px;
+            font-size: 1.12rem;
+        }
+
+        /* Features */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 23px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow);
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .feature-card img {
+            width: 100%;
+            height: 175px;
+            object-fit: cover;
+        }
+
+        .feature-content {
+            padding: 23px 19px;
+        }
+
+        .feature-content i {
+            font-size: 1.5rem;
+            color: #e99c87;
+            margin-bottom: 12px;
+        }
+
+        .feature-content h3 {
+            color: var(--brown);
+            margin-bottom: 9px;
+            font-size: 1.05rem;
+        }
+
+        .feature-content p {
+            font-size: 0.9rem;
+            line-height: 1.8;
+        }
+
+        /* Brand Story */
+        .story-section {
+            background: #fff0e7;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .story-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 55px;
+        }
+
+        .story-image img {
+            width: 100%;
+            height: 380px;
+            object-fit: cover;
+            border-radius: 28px;
+            box-shadow: var(--shadow);
+        }
+
+        .story-text h2 {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            color: var(--brown);
+            font-size: 2.1rem;
+            margin-bottom: 22px;
+        }
+
+        .story-text p {
+            margin-bottom: 18px;
+        }
+
+        .story-signature {
+            color: #d58e79;
+            font-weight: 700;
+            margin-top: 25px;
+        }
+
+        /* Reviews */
+        .review-section {
+            background: white;
+        }
+
+        .review-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .review-card {
+            background: #fffaf6;
+            padding: 30px;
+            border-radius: 23px;
+            border: 1px solid var(--border);
+        }
+
+        .stars {
+            color: #edb46f;
+            margin-bottom: 15px;
+        }
+
+        .review-card p {
+            font-size: 0.94rem;
+            margin-bottom: 22px;
+        }
+
+        .review-user {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--brown);
+            font-weight: 600;
+        }
+
+        .avatar {
+            width: 43px;
+            height: 43px;
+            border-radius: 50%;
+            background: var(--gradient);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #76564c;
+        }
+
+        .review-disclaimer {
+            text-align: center;
+            font-size: 0.8rem;
+            color: #a18c83;
+            margin-top: 22px;
+        }
+
+        /* Final CTA */
+        .final-cta {
+            padding: 85px 20px;
+            background: var(--gradient);
+            text-align: center;
+        }
+
+        .final-cta h2 {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            font-size: 2.4rem;
+            color: #654c45;
+            margin-bottom: 15px;
+        }
+
+        .final-cta p {
+            color: #765c52;
+            margin-bottom: 28px;
+        }
+
+        .final-cta .btn {
+            background: white;
+            color: #bd816d;
+        }
+
+        .price-area {
+            margin-bottom: 25px;
+        }
+
+        .original-price {
+            font-size: 1.1rem;
+            text-decoration: line-through;
+            color: #a78b7f;
+        }
+
+        .sale-price {
+            font-size: 2.5rem;
+            font-weight: 900;
+            color: #654c45;
+            margin-left: 10px;
+        }
+
+        .discount-tag {
+            display: inline-block;
+            background: #fffaf5;
+            color: #d78370;
+            border-radius: 20px;
+            padding: 4px 12px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-left: 8px;
+        }
+
+        /* Footer */
+        footer {
+            background: #fffaf5;
+            text-align: center;
+            padding: 35px 20px;
+            border-top: 1px solid var(--border);
+        }
+
+        footer .logo {
+            margin-bottom: 10px;
+        }
+
+        footer p {
+            font-size: 0.85rem;
+        }
+
+        .social-links {
+            margin: 18px 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            font-size: 1.2rem;
+            color: #d58e79;
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .hero-content,
+            .story-content {
+                gap: 35px;
+            }
+
+            .feature-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 650px) {
+            .section {
+                padding: 65px 0;
+            }
+
+            .nav-links {
+                gap: 12px;
+                font-size: 0.78rem;
+            }
+
+            .nav-links .nav-cta {
+                display: none;
+            }
+
+            .logo {
+                font-size: 1.3rem;
+            }
+
+            .hero {
+                padding: 55px 0 70px;
+            }
+
+            .hero-content,
+            .story-content {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-content {
+                gap: 40px;
+            }
+
+            .hero h1 {
+                font-size: 2.35rem;
+            }
+
+            .hero-image {
+                margin: 0 8px;
+            }
+
+            .floating-note {
+                left: -5px;
+            }
+
+            .pain-grid,
+            .review-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 13px;
+            }
+
+            .feature-content {
+                padding: 17px 13px;
+            }
+
+            .feature-card img {
+                height: 125px;
+            }
+
+            .feature-content h3 {
+                font-size: 0.95rem;
+            }
+
+            .feature-content p {
+                font-size: 0.82rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .story-image img {
+                height: 270px;
+            }
+
+            .final-cta h2 {
+                font-size: 1.85rem;
+            }
+
+            .sale-price {
+                font-size: 2.2rem;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .nav-links {
+                gap: 8px;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container navbar">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-heart"></i> 沐沐商城
+            </a>
+
+            <nav class="nav-links">
+                <a href="#features">商品特色</a>
+                <a href="#story">品牌故事</a>
+                <a href="#reviews">顧客評價</a>
+                <a href="#buy" class="nav-cta">立即選購 ♡</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 1. Hero -->
+    <section class="hero">
+        <span class="decoration one">✿</span>
+        <span class="decoration two">♡</span>
+
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="hero-tag">
+                    <i class="fa-solid fa-sparkles"></i>
+                    日常穿搭的小美好
+                </span>
+
+                <h1>
+                    隨心搭配日常，<br>
+                    展現<span class="highlight">獨特品味。</span>
+                </h1>
+
+                <p>
+                    一款兼具時尚與實用的日常側背包，
+                    讓簡單的穿搭也能擁有自己的風格。
+                    不必追逐流行，也能展現與眾不同的魅力。
+                </p>
+
+                <a href="#buy" class="btn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    探索質感側背包
+                </a>
+
+                <div class="hero-features">
+                    <span><i class="fa-solid fa-check-circle"></i>簡約時尚</span>
+                    <span><i class="fa-solid fa-check-circle"></i>日常實用</span>
+                    <span><i class="fa-solid fa-check-circle"></i>質感設計</span>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://placehold.co/400x300/fff0e5/9b796a?text=Fashion+Shoulder+Bag"
+                     alt="沐沐商城時尚側背包商品主圖">
+
+                <div class="floating-note">
+                    <i class="fa-solid fa-heart"></i>
+                    為日常增添一點小美好 ♡
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Pain Points -->
+    <section class="section pain-section">
+        <div class="container">
+            <h2 class="section-title">日常選包的小煩惱</h2>
+            <p class="section-subtitle">
+                你是不是也有這些困擾呢？
+            </p>
+
+            <div class="pain-grid">
+
+                <div class="pain-card">
+                    <div class="pain-icon">
+                        <i class="fa-solid fa-shirt"></i>
+                    </div>
+                    <h3>穿搭總是少了亮點？</h3>
+                    <p>
+                        每天穿著簡單，卻總覺得少了一點特色，
+                        想透過包包讓整體造型更加分。
+                    </p>
+                </div>
+
+                <div class="pain-card">
+                    <div class="pain-icon">
+                        <i class="fa-solid fa-wallet"></i>
+                    </div>
+                    <h3>好看又實用很難兼得？</h3>
+                    <p>
+                        不想只追求外觀，也希望包包能滿足
+                        日常外出與基本收納需求。
+                    </p>
+                </div>
+
+                <div class="pain-card">
+                    <div class="pain-icon">
+                        <i class="fa-solid fa-clone"></i>
+                    </div>
+                    <h3>不想總是和別人撞款？</h3>
+                    <p>
+                        希望挑選有設計感的包款，
+                        讓自己的日常穿搭更有個人特色。
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Features -->
+    <section class="section" id="features">
+        <div class="container">
+            <h2 class="section-title">讓日常更加分的理由</h2>
+            <p class="section-subtitle">
+                從外觀到實用，兼顧每一個小細節 ♡
+            </p>
+
+            <div class="feature-grid">
+
+                <div class="feature-card">
+                    <img src="https://placehold.co/400x300/fff0e5/9b796a?text=Fashion+Design"
+                         alt="時尚設計">
+                    <div class="feature-content">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <h3>01｜時尚設計</h3>
+                        <p>
+                            簡約有型的外觀設計，
+                            為日常穿搭增添亮點，
+                            輕鬆打造個人風格。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <img src="https://placehold.co/400x300/ffecd2/9b796a?text=Daily+Use"
+                         alt="日常實用">
+                    <div class="feature-content">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <h3>02｜日常實用</h3>
+                        <p>
+                            兼顧美觀與收納需求，
+                            適合學生及小資族日常使用，
+                            陪伴每一段生活時光。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <img src="https://placehold.co/400x300/fce8df/9b796a?text=Unique+Style"
+                         alt="獨特風格">
+                    <div class="feature-content">
+                        <i class="fa-solid fa-star"></i>
+                        <h3>03｜不易撞款</h3>
+                        <p>
+                            注重設計感與個人特色，
+                            不必盲目跟隨流行，
+                            也能展現自己的品味。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <img src="https://placehold.co/400x300/fff1e9/9b796a?text=Quality+Care"
+                         alt="品質保障">
+                    <div class="feature-content">
+                        <i class="fa-solid fa-shield-heart"></i>
+                        <h3>04｜品質保障</h3>
+                        <p>
+                            重視商品品質與購物體驗，
+                            用心挑選每一款商品，
+                            讓每次購物更加安心。
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Brand Story -->
+    <section class="section story-section" id="story">
+        <div class="container story-content">
+
+            <div class="story-image">
+                <img src="https://placehold.co/400x300/ffecd2/9b796a?text=Mumu+Lifestyle"
+                     alt="沐沐商城品牌生活風格">
+            </div>
+
+            <div class="story-text">
+                <span class="hero-tag">ABOUT MUMU ♡</span>
+
+                <h2>
+                    每一份日常，<br>
+                    都值得擁有自己的風格。
+                </h2>
+
+                <p>
+                    我們希望每個人都能找到適合自己的包飾，
+                    不必盲目追求流行，也不需要花費太多，
+                    就能為日常穿搭增添特色。
+                </p>
+
+                <p>
+                    因此，我們以時尚設計與實用需求為出發點，
+                    挑選兼具質感與功能性的側背包、後背包
+                    及各式包飾。
+                </p>
+
+                <p>
+                    沐沐商城相信，真正適合自己的商品，
+                    不只是搭配上的選擇，更是展現個人品味的方式。
+                </p>
+
+                <div class="story-signature">
+                    MUMU SHOP — 讓日常更有自己的模樣 ♡
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 5. Reviews -->
+    <section class="section review-section" id="reviews">
+        <div class="container">
+            <h2 class="section-title">購物體驗分享</h2>
+            <p class="section-subtitle">
+                每一份用心，都希望成為美好的購物回憶。
+            </p>
+
+            <div class="review-grid">
+
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                        「包包的外型很簡約，平常搭配衣服很方便，
+                        不會太過浮誇，日常出門背著也很好看！」
+                    </p>
+
+                    <div class="review-user">
+                        <div class="avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <span>小晴</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                        「平常上課和出門都很適合，
+                        外觀好看又兼顧實用性，
+                        整體風格很符合我的喜好。」
+                    </p>
+
+                    <div class="review-user">
+                        <div class="avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <span>米米</span>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p>
+                        「喜歡這種簡單又有設計感的包款，
+                        不需要特別搭配就很有整體感，
+                        是日常穿搭很好的選擇。」
+                    </p>
+
+                    <div class="review-user">
+                        <div class="avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <span>安安</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="review-disclaimer">
+                ※ 以上為版面示意用虛構評價，正式販售時請替換為真實顧客回饋。
+            </p>
+        </div>
+    </section>
+
+    <!-- 6. Final CTA -->
+    <section class="final-cta" id="buy">
+        <div class="container">
+            <h2>讓喜歡的風格，融入每一天 ♡</h2>
+
+            <p>
+                一款適合日常的質感側背包，<br>
+                為你的每一次出門增添一點美好。
+            </p>
+
+            <div class="price-area">
+                <span style="font-size:1rem;color:#765c52;">
+                    側背包優惠價格
+                </span>
+
+                <div style="margin-top:5px;">
+                    <span class="original-price">NT$299</span>
+
+                    <span class="sale-price">NT$199</span>
+
+                    <span class="discount-tag">約67折</span>
+                </div>
+
+                <p style="font-size:0.85rem;margin-top:8px;">
+                    現省 NT$100
+                </p>
+            </div>
+
+            <a href="#" class="btn">
+                <i class="fa-solid fa-heart"></i>
+                立即選購，打造專屬風格
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="logo">
+            <i class="fa-solid fa-heart"></i> 沐沐商城
+        </div>
+
+        <p>隨心搭配日常，展現獨特品味。</p>
+
+        <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" aria-label="Line"><i class="fa-brands fa-line"></i></a>
+        </div>
+
+        <p>© 2026 MUMU SHOP. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
